@@ -1,0 +1,10 @@
+{
+  "name": "Level Up",
+  "short_name": "Level Up",
+  "description": "Train, eat clean, read daily. Earn XP and climb the ranks.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0d14",
+  "theme_color": "#0b0d14",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
